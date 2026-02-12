@@ -1,0 +1,30 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --main-color: #0b5eca;
+    --bg-color-1: #2b2b2b;
+    --bg-color-2:#1a1a1a;
+    --text-color-1: #dddddd;
+    --text-color-2: #c4c4c4;
+    --text-color-3: #979797;
+    --border-color:#3f3f3f;
+    --lido:#16a34a;
+    --nao-lido:#dc2626;
+}
+
+body {
+    background-color: var(--bg-color-1);
+    color: var(--text-color-1);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--text-color-1);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
